@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎧 DJ Nascimento | Official EPK (Electronic Press Kit)
 
-## Getting Started
+![Next.js](https://img.shields.io/badge/next.js-%23000000.svg?style=for-the-badge&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer&logoColor=blue)
 
-First, run the development server:
+Um Electronic Press Kit (EPK) imersivo, cinematográfico e de alta performance desenvolvido para o **DJ e Produtor Musical Pedro Nascimento**. O projeto foi desenhado para transmitir a autoridade do artista na cena do Mega Funk, oferecendo uma experiência de navegação premium, fluida e com estética de aplicativo nativo.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+> **Visualizar o Projeto Online:** [🔗 Insira o link da Vercel aqui]
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ✨ Destaques e Features (O "Estado de Flow")
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Este projeto foca em uma arquitetura de UI contínua ("estado de flow"), evitando a sensação de páginas empilhadas e criando um ecossistema imersivo em cada seção:
 
-## Learn More
+*   **Cinematic 3D Hero:** Fundo em WebGL (Canvas) integrado com animações e efeitos de hover, trazendo uma introdução de alto impacto com carregamento otimizado (Preload & Fade in).
+*   **Gestão de Vídeos via Cloudinary:** Galeria de vídeos interativa rodando de forma nativa. Otimização de custos de *bandwidth* (transferência de dados) hospedando os arquivos `.mp4` originais na nuvem.
+*   **Video Lightbox & Carrossel Híbrido:** Vitrine de vídeos empilhados que se expande para um carrossel horizontal contido, mantendo o layout limpo.
+*   **Floating Navigation Magnética:** Barra lateral de navegação com âncoras dinâmicas, *smooth scrolling* nativo e efeitos de hover magnéticos.
+*   **Coreografia de Animações:** Uso intensivo do `staggerChildren` e filtros de `blur` (Framer Motion) para criar entradas de texto e cards que "nascem" suavemente da tela.
+*   **Otimização de Imagens (Next.js Image):** Conversão automática para WebP e redimensionamento nativo para garantir carregamento instantâneo.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🛠️ Tecnologias Utilizadas
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+*   **Framework:** [Next.js](https://nextjs.org/) (App Router)
+*   **Biblioteca UI:** [React](https://reactjs.org/)
+*   **Estilização:** [Tailwind CSS](https://tailwindcss.com/)
+*   **Animações 2D/UI:** [Framer Motion](https://www.framer.com/motion/)
+*   **Renderização 3D:** Three.js / React Three Fiber
+*   **Ícones:** [React Icons](https://react-icons.github.io/react-icons/)
+*   **Hospedagem de Mídia:** [Cloudinary](https://cloudinary.com/) (Vídeos)
+*   **Deploy:** [Vercel](https://vercel.com/)
