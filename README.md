@@ -7,8 +7,6 @@
 
 Um Electronic Press Kit (EPK) imersivo, cinematográfico e de alta performance desenvolvido para o **DJ e Produtor Musical Pedro Nascimento**. O projeto foi desenhado para transmitir a autoridade do artista na cena do Mega Funk, oferecendo uma experiência de navegação premium, fluida e com estética de aplicativo nativo.
 
-> **Visualizar o Projeto Online:** [🔗 Insira o link da Vercel aqui]
-
 ---
 
 ## ✨ Destaques e Features (O "Estado de Flow")

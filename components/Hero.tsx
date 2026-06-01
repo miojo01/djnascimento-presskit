@@ -218,7 +218,7 @@ export default function Hero() {
             <svg stroke="currentColor" fill="currentColor" strokeWidth="0" viewBox="0 0 448 512" height="20" width="20" xmlns="http://www.w3.org/2000/svg" className="ml-1"><path d="M424.4 214.7L72.4 6.6C43.8-10.3 0 6.1 0 47.9V464c0 37.5 40.7 60.1 72.4 41.3l352-208c31.4-18.5 31.5-64.1 0-82.6z"></path></svg>
           </a>
 
-          <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" className="w-12 h-12 rounded-full border border-gray-500/50 flex items-center justify-center text-gray-300 hover:text-blue-400 hover:border-blue-400 transition-colors">
+          <a href="https://wa.me/554799539208" target="_blank" rel="noopener noreferrer" className="w-12 h-12 rounded-full border border-gray-500/50 flex items-center justify-center text-gray-300 hover:text-blue-400 hover:border-blue-400 transition-colors">
             <svg stroke="currentColor" fill="none" strokeWidth="2" viewBox="0 0 24 24" strokeLinecap="round" strokeLinejoin="round" height="18" width="18" xmlns="http://www.w3.org/2000/svg"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
           </a>
 
